@@ -3,6 +3,7 @@
 #### 1.2.0-snapshot-4
 
 * Ajout du profil AsOperationOutcomeMssProfile (erreurs de l'API BAL MSSanté), de 8 exemples et de la page « Gestion des erreurs BAL MSSanté »
+* Ajout de l'extension isResponsible sur la BAL MSS de type CAB du Practitioner (une BAL CAB peut être associée à plusieurs Practitioner), avec invariant restreignant son usage aux BAL CAB [#319](https://github.com/ansforge/IG-fhir-annuaire/pull/319)
 
 #### 1.2.0-snapshot-3
 
